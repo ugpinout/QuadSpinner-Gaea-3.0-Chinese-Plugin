@@ -38,5 +38,8 @@
 
 <img width="1920" height="1080" alt="预览-文件菜单" src="https://github.com/user-attachments/assets/057d8e52-1373-4b86-b472-cd87b5b32fe6" />
 
+# 可以拖动
+<img width="251" height="281" alt="image" src="https://github.com/user-attachments/assets/c2816f2f-67a1-4699-ba0e-d9a26e8bf845" />
+
 <img width="276" height="206" alt="预览-右键菜单" src="https://github.com/user-attachments/assets/f8519696-cbfc-47a3-bee9-c839406bb4e0" />
 
