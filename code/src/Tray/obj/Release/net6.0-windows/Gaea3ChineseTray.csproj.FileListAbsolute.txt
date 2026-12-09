@@ -1,0 +1,15 @@
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\pub\Gaea3中文.exe
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\pub\Gaea3中文.deps.json
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\pub\Gaea3中文.runtimeconfig.json
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\pub\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\pub\Gaea3中文.pdb
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.csproj.AssemblyReference.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.AssemblyInfoInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.AssemblyInfo.cs
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\refint\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3中文.pdb
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\Gaea3ChineseTray.genruntimeconfig.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\ref\Gaea3中文.dll

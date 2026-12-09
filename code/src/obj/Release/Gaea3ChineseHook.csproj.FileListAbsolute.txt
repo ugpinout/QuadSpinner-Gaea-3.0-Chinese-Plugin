@@ -1,0 +1,8 @@
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.csproj.AssemblyReference.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.AssemblyInfoInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.AssemblyInfo.cs
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\obj\Release\Gaea3ChineseHook.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\Gaea3ChineseHook.deps.json
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\Gaea3ChineseHook.dll

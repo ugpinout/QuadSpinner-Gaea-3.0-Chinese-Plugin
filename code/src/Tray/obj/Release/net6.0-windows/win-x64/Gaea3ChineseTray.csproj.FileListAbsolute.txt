@@ -1,0 +1,15 @@
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\bin\Release\net6.0-windows\win-x64\Gaea3中文.exe
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\bin\Release\net6.0-windows\win-x64\Gaea3中文.deps.json
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\bin\Release\net6.0-windows\win-x64\Gaea3中文.runtimeconfig.json
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\bin\Release\net6.0-windows\win-x64\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\bin\Release\net6.0-windows\win-x64\Gaea3中文.pdb
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.csproj.AssemblyReference.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.AssemblyInfoInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.AssemblyInfo.cs
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\refint\Gaea3中文.dll
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3中文.pdb
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\Gaea3ChineseTray.genruntimeconfig.cache
+C:\Users\Administrator\Doubao\chats\2026-12-09\new-chat-2\Gaea3中文插件\src\Tray\obj\Release\net6.0-windows\win-x64\ref\Gaea3中文.dll
